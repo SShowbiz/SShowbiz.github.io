@@ -46,7 +46,13 @@ title: Hyeonwoo Kim
     {% for pub in site.data.publications %}
     <li class="pub">
       <div class="pub-media">
-        {% if pub.image %}
+        {% if pub.video %}
+        <video autoplay loop muted playsinline preload="metadata" poster="{{ pub.image | relative_url }}" width="{{ pub.video_width | default: 2304 }}" height="{{ pub.video_height | default: 2304 }}" aria-label="{{ pub.video_description | escape }}">
+          <source src="{{ pub.video | relative_url }}" type="video/mp4">
+          <img src="{{ pub.image | relative_url }}" alt="{{ pub.title | escape }}">
+        </video>
+        <img class="pub-motion-poster" src="{{ pub.image | relative_url }}" alt="{{ pub.title | escape }}" loading="lazy">
+        {% elsif pub.image %}
         <img src="{{ pub.image | relative_url }}" alt="{{ pub.title }}" loading="lazy">
         {% endif %}
       </div>

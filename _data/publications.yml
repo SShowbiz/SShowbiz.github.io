@@ -1,4 +1,4 @@
-- title: "DeVI: Physics-based Dexterous Human-Object Interaction via Synthetic Video Imitation"
+- title: "DASH: Physics-based Dexterous Character Animation from Imitating Synthetic Human-Object Interaction Videos"
   venue: Preprint
   authors:
     - name: Hyeonwoo Kim
@@ -12,12 +12,16 @@
       url: https://junc0ng.github.io/
     - name: Hanbyul Joo
       url: https://jhugestar.github.io/
-  image: /assets/images/devi_updated.gif
+  image: /assets/images/dash-thumbnail.jpg
+  video: /assets/images/dash.mp4
+  video_width: 2304
+  video_height: 2304
+  video_description: "DASH simulations: trophy lifting, camera handling, barbell lifting, and high-bar pull-ups."
   links:
     - label: Paper
       url: https://arxiv.org/abs/2604.20841
     - label: Project Page
-      url: https://snuvclab.github.io/devi/
+      url: https://snuvclab.github.io/dash/
 
 - title: "SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image"
   venue: NeurIPS 2026
@@ -57,7 +61,7 @@
   image: /assets/images/david.gif
   links:
     - label: Paper
-      url: https://arxiv.org/abs/2501.08333
+      url: https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_DAViD_Modeling_Dynamic_Affordance_of_3D_Objects_Using_Pre-trained_Video_ICCV_2025_paper.pdf
     - label: Video
       url: https://youtu.be/aAU-EpiV7HU
     - label: Project Page
@@ -97,7 +101,7 @@
   image: /assets/images/coma.gif
   links:
     - label: Paper
-      url: https://arxiv.org/abs/2401.12978
+      url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06824.pdf
     - label: Video
       url: https://youtu.be/H1mDX0HdtSY
     - label: Project Page

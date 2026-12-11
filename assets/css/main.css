@@ -219,9 +219,17 @@ img { max-width: 100%; height: auto; display: block; }
   border-bottom: 1px dashed var(--border);
 }
 .pub:last-child { border-bottom: 0; }
-.pub-media img {
+.pub-media img,
+.pub-media video {
+  display: block;
   width: 100%;
+  height: auto;
   border-radius: var(--radius);
+}
+.pub-media .pub-motion-poster { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .pub-media video { display: none; }
+  .pub-media .pub-motion-poster { display: block; }
 }
 .pub-venue {
   margin: 0 0 6px;
